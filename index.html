@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        body {
+            background: radial-gradient(circle at center, #0a1a3c 60%, #1a237e 100%);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- TO convert Addresses to lowercase -->
+
+    <div class="container d-flex justify-content-center mt-5">
+        <div class="border border-5 rounded-4 border-warning p-1 d-flex flex-column justify-content-center align-items-center"
+            style="max-width: 500px; width: 100%; min-height: 400px; ">
+            <div class="row w-100 d-flex flex-column justify-content-center align-items-center ">
+
+                <div class="col-lg-5 col-md-3 col-sm-12 text-center">
+                    <label for="" class=" col-form-label fs-4 text-white ">Address:</label>
+                </div>
+
+                <div class="col mb-3">
+                    <input type="text" class="form-control " id="youraddress" style="border: 2px solid rgb(255, 81, 0);"
+                        placeholder="Enter your address here ">
+                </div>
+
+                <div class="col-12  text-center">
+                    <p id="show" class="mt-3 fs-4 text-white">Your Address will appear here!</p>
+                </div>
+
+                <div class="d-grid gap-2">
+                    <button class="btn btn-warning text-white fs-4" type="button" onclick="toConfirm()">Submit</button>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+    <!-- To remove extra spaces -->
+
+    <div class="container d-flex justify-content-center mt-5">
+        <div class="border border-5 rounded-4 border-warning p-1 d-flex flex-column justify-content-center align-items-center"
+            style="max-width: 500px; width: 100%;  min-height: 400px; ">
+            <div class="row w-100 d-flex flex-column align-items-center mt-2 ">
+
+                <div class="col-lg-5 col-md-3 col-sm-12  text-center">
+                    <label for="" class=" col-form-label fs-4 text-white ">Essay:</label>
+                </div>
+
+                <div class="col mb-3">
+                    <textarea class="form-control" id="essay" rows="8" cols="20" placeholder="Write your essay here "
+                        aria-label="First name"> </textarea>
+                </div>
+
+                <div class="col-12  text-center">
+                    <p id="showEssay" class="mt-3 fs-4 text-white">Your essay appears here!</p>
+                </div>
+
+                <div class="d-grid gap-2">
+                    <button class="btn btn-warning text-white fs-4" type="button"
+                        onclick="toSubmitEssay()">Submit</button>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- discount in taki groceries store -->
+    <div class="container d-flex justify-content-center mt-5">
+        <div class="border border-5 rounded-4 border-warning p-1 d-flex flex-column justify-content-center align-items-center"
+            style="max-width: 500px; width: 100%; min-height: 400px;">
+            <div class="row w-100 d-flex flex-column justify-content-center align-items-center ">
+
+                <div class="col-lg-5 col-md-3 col-sm-12  text-center">
+                    <label for="" class=" col-form-label fs-4 text-white ">No of item:</label>
+                </div>
+
+                <div class="col mb-3">
+                    <input type="text" class="form-control" 
+                        placeholder="Enter the number of items in your Cart " aria-label="First name" id="cart">
+                </div>
+
+                <div class="col-12  text-center">
+                    <p id="showDiscount" class="mt-3 fs-4 text-white">Your discount appears here</p>
+                </div>
+
+                <div class="d-grid gap-2">
+                    <button class="btn btn-warning text-white fs-4" type="button"
+                        onclick="toCheckDiscount()">Submit</button>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- laotech weather -->
+
+    <div class="container d-flex justify-content-center mt-5">
+        <div class="border border-5 rounded-4 border-warning p-1 d-flex flex-column justify-content-center align-items-center"
+            style="max-width: 500px; width: 100%; min-height: 400px;">
+            <div class="row w-100 d-flex flex-column justify-content-center align-items-center ">
+
+                <div class="col-lg-5 col-md-3 col-sm-12  text-center">
+                    <label for="" class=" col-form-label fs-6 text-white ">Weather Temperature</label>
+                </div>
+
+                <div class="col mb-3">
+                    <input type="text" class="form-control" id="weather" placeholder="Enter the temperature"
+                        aria-label="First name" id="weight">
+                </div>
+
+
+                <div class="col-12  text-center">
+                    <p id="showWeather" class="mt-3 fs-4 text-white">Your weather temperature will appear here!</p>
+                </div>
+
+                <div class=" col-12 d-grid gap-2">
+                    <button class="btn btn-warning text-white fs-4" type="button"
+                        onclick=" toCheckWeather()">Submit</button>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <!-- BMI Result -->
+
+    <div class="container d-flex justify-content-center mt-5">
+        <div class="border border-5 rounded-4 border-warning p-1 d-flex flex-column justify-content-center align-items-center"
+            style="max-width: 500px; width: 100%; min-height: 400px; ">
+            <div class="row w-100 d-flex flex-column justify-content-center align-items-center ">
+
+                <div class="col-lg-5 col-md-3 col-sm-12  text-center">
+                    <label for="" class=" col-form-label fs-6 text-white ">Weight</label>
+                </div>
+
+
+                <div class="col mb-3">
+                    <input type="text" class="form-control" placeholder="Enter your weight" aria-label="First name"
+                        id="weight">
+                </div>
+
+                <div class="col-lg-5 col-md-3 col-sm-12  text-center">
+                    <label for="" class=" col-form-label fs-6 text-white ">height</label>
+                </div>
+
+                <div class="col">
+                    <input type="text" class="form-control" placeholder="Enter your height" aria-label="Last name"
+                        id="height">
+                </div>
+
+
+
+                <div class="col-12  text-center">
+                    <p id="showBMI" class="mt-3 fs-4 text-white">Your weather temperature will appear here!</p>
+                </div>
+
+                <div class=" col-12 d-grid gap-2">
+                    <button class="btn btn-warning text-white fs-4" type="button" onclick=" toCalcBMI()">Submit</button>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- gaming Company -->
+    <div class="container d-flex justify-content-center mt-5">
+        <div class="border border-5 rounded-4 border-warning p-1 d-flex flex-column justify-content-center align-items-center"
+            style="max-width: 500px; width: 100%; min-height: 400px;">
+            <div class="row w-100 d-flex flex-column justify-content-center align-items-center ">
+
+                <div class="col-lg-5 col-md-3 col-sm-12  text-center">
+                    <label for="" class=" col-form-label fs-6 text-white ">Username:</label>
+                </div>
+
+                <div class="col mb-3">
+                    <input type="text" class="form-control" placeholder="Enter your username" aria-label="First name"
+                        id="usernamess">
+                </div>
+
+
+                <div class="col-12  text-center">
+                    <p id="wellcomeTheUser" class="mt-3 fs-4 text-white">Your UserName appears here</p>
+                </div>
+
+                <div class=" col-12 d-grid gap-2">
+                    <button class="btn btn-warning text-white fs-4" type="button"
+                        onclick="toSubmitUsername()">Submit</button>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!--AIRLINE LUGGAGE -->
+
+    <div class="container d-flex justify-content-center mt-5">
+        <div class="border border-5 rounded-4 border-warning p-1 d-flex flex-column justify-content-center align-items-center"
+            style="max-width: 500px; width: 100%; min-height: 400px; ">
+            <div class="row w-100 d-flex flex-column justify-content-center align-items-center ">
+
+                <div class="col-lg-5 col-md-3 col-sm-12  text-center">
+                    <label for="" class=" col-form-label fs-6 text-white ">Luggage weight:</label>
+                </div>
+
+                <div class="col mb-3">
+                    <input type="text" class="form-control" placeholder="Enter your luggage weight"
+                        aria-label="First name" id="luggages">
+                </div>
+
+
+                <div class="col-12  text-center">
+                    <p id="showLuggage" class="mt-3 fs-4 text-white">Your Luggage weight appears here</p>
+                </div>
+
+                <div class=" col-12 d-grid gap-2">
+                    <button class="btn btn-warning text-white fs-4" type="button"
+                        onclick=" toWeightLuggage() ">Submit</button>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <!-- OAU UNIVERSITY -->
+
+    <div class="container d-flex justify-content-center mt-5">
+        <div class="border border-5 rounded-4 border-warning p-1 d-flex flex-column justify-content-center align-items-center"
+            style="max-width: 500px; width: 100%; min-height: 400px; ">
+            <div class="row w-100 d-flex flex-column justify-content-center align-items-center ">
+
+                <div class="col-lg-5 col-md-3 col-sm-12  text-center">
+                    <label for="" class=" col-form-label fs-6 text-white ">Luggage weight:</label>
+                </div>
+
+                <div class="col mb-3">
+                    <input type="text" class="form-control" placeholder="Enter your mail here" aria-label="First name"
+                        id="oau">
+                </div>
+
+
+                <div class="col-12  text-center">
+                    <p id="showmail" class="mt-3 fs-4 text-white">Your mail will show here</p>
+                </div>
+
+                <div class=" col-12 d-grid gap-2">
+                    <button class="btn btn-warning text-white fs-4" type="button"
+                        onclick="  checkMail() ">Submit</button>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+    <!-- SECONDARY SCHOOL -->
+
+    <div class="container d-flex justify-content-center mt-5">
+        <div class="border border-5 rounded-4 border-warning p-1 d-flex flex-column justify-content-center align-items-center"
+            style="max-width: 500px; width: 100%; min-height: 400px; ">
+            <div class="row w-100 d-flex flex-column justify-content-center align-items-center ">
+
+                <div class="col-lg-5 col-md-3 col-sm-12  text-center">
+                    <label for="" class=" col-form-label fs-6 text-white ">Student scores:</label>
+                </div>
+
+                <div class="col mb-3">
+                    <input type="text" class="form-control" placeholder="Enter your score" aria-label="First name"
+                        id="grade">
+                </div>
+
+
+                <div class="col-12  text-center">
+                    <p id="showGrade" class="mt-3 fs-4 text-white">Your grade will show here</p>
+                </div>
+
+                <div class=" col-12 d-grid gap-2">
+                    <button class="btn btn-warning text-white fs-4" type="button" onclick="checkGrade()">Submit</button>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- Discount 2 -->
+
+    <div class="container d-flex justify-content-center mt-5">
+        <div class="border border-5 rounded-4 border-warning p-1 d-flex flex-column justify-content-center align-items-center"
+            style="max-width: 500px; width: 100%; min-height: 400px;">
+            <div class="row w-100 d-flex flex-column justify-content-center align-items-center ">
+
+                <div class="col-lg-5 col-md-3 col-sm-12  text-center">
+                    <label for="" class=" col-form-label fs-6 text-white ">Amount of goods</label>
+                </div>
+
+                <div class="col mb-3">
+                    <input type="text" class="form-control" placeholder="Enter the amount of your goods"
+                        aria-label="First name" id="yourprice">
+                </div>
+
+
+                <div class="col-12  text-center">
+                    <p id="showDis" class="mt-3 fs-4 text-white">Your discount appears here</p>
+                </div>
+
+                <div class=" col-12 d-grid gap-2">
+                    <button class="btn btn-warning text-white fs-4" type="button"
+                        onclick="calcDiscount()">Check</button>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- department -->
+    <div class="container d-flex justify-content-center mt-5">
+        <div class="border border-5 rounded-4 border-warning p-1 d-flex flex-column justify-content-center align-items-center"
+            style="max-width: 500px; width: 100%; min-height: 400px; ">
+            <div class="row w-100 d-flex flex-column justify-content-center align-items-center ">
+
+                <div class="col-lg-5 col-md-3 col-sm-12  text-center">
+                    <label for="" class=" col-form-label fs-6 text-white ">Enter your jamb score</label>
+                </div>
+
+                <div class="col mb-3">
+                    <input type="text" class="form-control" placeholder="Enter the amount of your goods"
+                        aria-label="First name" id="yourScore">
+                </div>
+
+                <div class="col-lg-5 col-md-3 col-sm-12  text-center">
+                    <label for="" class=" col-form-label fs-6 text-white ">Select your preffered course</label>
+                </div>
+
+                <div class="col mb-3  text-center">
+                    <select class="form-select" aria-label="Default select example" id="department">
+                        <option selected>Select your preffered course</option>
+                        <option value="med">Medicine</option>
+                        <option value="sci">Sciences</option>
+                        <option value="eng">Engineering</option>
+                        <option value="arttt">Arts</option>
+
+                    </select>
+                </div>
+
+
+                <div class="col-12  text-center">
+                    <p id="showJamb" class="mt-3 fs-4 text-white">Your discount appears here</p>
+                </div>
+
+
+
+                <div class=" col-12 d-grid gap-2">
+                    <button class="btn btn-warning text-white fs-4" type="button" onclick="toCheck()">Check</button>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+    <!-- INEC -->
+    <div class="container d-flex justify-content-center mt-5">
+        <div class="border border-5 rounded-4 border-warning p-1 d-flex flex-column justify-content-center align-items-center"
+            style="max-width: 500px; width: 100%; min-height: 400px; ">
+            <div class="row w-100 d-flex flex-column justify-content-center align-items-center ">
+
+                <div class="col-lg-5 col-md-3 col-sm-12  text-center">
+                    <label for="" class=" col-form-label fs-6 text-white ">Year of Birth</label>
+                </div>
+
+                <div class="col mb-3">
+                    <input type="text" class="form-control" placeholder="Enter your Birth Year" aria-label="First name"
+                        id="yourBirth">
+                </div>
+
+
+                <div class="col-12  text-center">
+                    <p id="showVote" class="mt-3 fs-4 text-white">Your eligibility to vote appears here</p>
+                </div>
+
+                <div class=" col-12 d-grid gap-2">
+                    <button class="btn btn-warning text-white fs-4" type="button" onclick="calcBirth()">Check</button>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+<script src="questions.js"></script>
+
+</html>
